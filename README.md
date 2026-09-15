@@ -1,1 +1,1 @@
-# 7006SCN_CNN_17079059
+# _CNN_project for VectorEco
